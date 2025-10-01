@@ -1,0 +1,6 @@
+@ASP.NET_TASK_HostAddress = http://localhost:5118
+
+GET {{ASP.NET_TASK_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
